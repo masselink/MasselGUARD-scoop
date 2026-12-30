@@ -1,6 +1,6 @@
 # MasselGUARD Scoop bucket
 
-Official [Scoop](https://scoop.sh/) bucket for **[MasselGUARD](https://github.com/masselink/MasselGUARD)** — a WireGuard tunnel manager for Windows with a WPF GUI and a companion CLI.
+Official [Scoop](https://scoop.sh/) bucket for **[MasselGUARD](https://github.com/masselink/MasselGUARD)** - a WireGuard tunnel manager for Windows with a WPF GUI and a companion CLI.
 
 ## Install
 
@@ -11,23 +11,23 @@ scoop install masselguard
 
 This installs both executables:
 
-- **`MasselGUARD.exe`** — the GUI, shimmed onto your `PATH` as `masselguard` (also added to the Start menu as *MasselGUARD*).
-- **`MasselGUARDcli.exe`** — the CLI, shimmed onto your `PATH` as `masselguardcli` so you can drive tunnels from a terminal.
+- **`MasselGUARD.exe`** - the GUI, shimmed onto your `PATH` as `masselguard` (also added to the Start menu as *MasselGUARD*).
+- **`MasselGUARDcli.exe`** - the CLI, shimmed onto your `PATH` as `masselguardcli` so you can drive tunnels from a terminal.
 
 Both x64 and ARM64 Windows are supported; Scoop picks the matching build automatically.
 
-> **Note:** MasselGUARD requires administrator rights to manage tunnels (it drives the wireguard-NT kernel driver), so it triggers a UAC prompt on launch. The informational CLI commands (`help`, `version`, `selftest`) run without elevation.
+> **Note:** MasselGUARD requires administrator rights to manage tunnels (it drives the wireguard-NT kernel driver), so it triggers a UAC prompt on launch. The CLI commands `help`, `version`, `selftest`, `dns` and `network` run without elevation; the others need an elevated terminal.
 
 ## Usage
 
 ```powershell
-masselguard help
-masselguard list
-masselguard connect <tunnel>
-masselguard status
+masselguardcli help
+masselguardcli list
+masselguardcli connect <tunnel>
+masselguardcli status
 ```
 
-Full command reference: see the [MasselGUARD README](https://github.com/masselink/MasselGUARD) and manual.
+Full command reference: see the [CLI manual](https://github.com/masselink/MasselGUARD/blob/main/docs/CLIManual.md).
 
 ## Update
 
